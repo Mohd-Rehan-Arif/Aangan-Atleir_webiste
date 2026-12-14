@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aangan &amp; Atelier — Architectural Interior Design Studio | India</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/styles/tokens.css" />
+    <link rel="stylesheet" href="./src/styles/before-after.css" />
+    <link rel="stylesheet" href="./src/styles/portfolio.css" />
+  </head>
+  <body id="top">
+    <!-- 1. Sticky Minimal Header & Navigation -->
+    <header class="studio-header">
+      <nav class="studio-nav" aria-label="Primary navigation">
+        <a href="#top" class="studio-brand">Aangan <span>&amp;</span> Atelier</a>
+
+        <div class="studio-nav-desktop">
+          <ul class="studio-nav-links">
+            <li><a class="studio-nav-link" href="#transformations">Transformations</a></li>
+            <li><a class="studio-nav-link" href="#approach">Approach</a></li>
+            <li><a class="studio-nav-link" href="#process">Process</a></li>
+            <li><a class="studio-nav-link" href="#press">Journal &amp; Press</a></li>
+            <li><a class="studio-nav-link" href="#inquire">Inquire</a></li>
+          </ul>
+          <a href="#inquire" class="studio-cta-pill">Book Consultation</a>
+        </div>
+
+        <button
+          type="button"
+          class="studio-menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+          aria-label="Toggle navigation menu"
+          data-menu-toggle
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </nav>
+
+      <div id="mobile-nav-drawer" class="studio-mobile-drawer" hidden>
+        <ul class="studio-mobile-links">
+          <li><a href="#transformations">Transformations</a></li>
+          <li><a href="#approach">Approach</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#press">Journal &amp; Press</a></li>
+          <li><a href="#inquire">Inquire</a></li>
+        </ul>
+        <a href="#inquire" class="studio-cta-pill">Book Consultation</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- 2. Interactive Before & After Project Showcase -->
+      <div id="transformations">
+        <div id="renovation-showcase"></div>
+      </div>
+
+      <!-- 3. Studio Ethos & Key Metrics Strip + 4. Design Services & Capabilities -->
+      <section id="approach" class="studio-section studio-section--surface" aria-labelledby="approach-heading">
+        <div class="studio-container">
+          <div class="ethos-grid">
+            <div>
+              <p class="studio-eyebrow">Architectural Restraint • Indian Craft</p>
+              <h2 class="studio-heading" id="approach-heading">
+                Warm Modernism Grounded in <em>Honest Materials</em>
+              </h2>
+            </div>
+            <p class="ethos-copy">
+              Founded across Delhi NCR, Mumbai, and Bengaluru, Aangan &amp; Atelier approaches every shell as an exercise in proportion, daylight, and longevity. We pair seasoned Burma teakwood, hand-poured terrazzo, breathable limewash, and unlacquered brass with quiet civil precision—delivering turnkey homes and boutique spaces built to age gracefully.
+            </p>
+          </div>
+
+          <div class="metrics-strip" aria-label="Studio track record">
+            <div class="metric-item">
+              <p class="metric-value">48+</p>
+              <p class="metric-label">Completed Spaces</p>
+            </div>
+            <div class="metric-item">
+              <p class="metric-value">3 Cities</p>
+              <p class="metric-label">Delhi NCR • Mumbai • Bengaluru</p>
+            </div>
+            <div class="metric-item">
+              <p class="metric-value">12–16 Wks</p>
+              <p class="metric-label">Turnkey Delivery</p>
+            </div>
+            <div class="metric-item">
+              <p class="metric-value">100%</p>
+              <p class="metric-label">Bespoke Millwork</p>
+            </div>
+          </div>
+
+          <div class="services-header" style="margin-top: clamp(2.75rem, 5vw, 4.25rem);">
+            <div>
+              <p class="studio-eyebrow">Design Services &amp; Capabilities</p>
+              <h3 class="studio-heading" style="font-size: clamp(1.75rem, 3vw, 2.5rem);">
+                Three Disciplines, <em>Single-Point Accountability</em>
+              </h3>
+            </div>
+            <p class="services-sub">
+              From structural gutting and MEP coordination to custom carpentry and final botanical styling, our studio leads every phase in-house.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card">
+              <div class="service-card-top">
+                <span class="service-index">01 / RESIDENTIAL</span>
+                <svg class="service-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M3 10.5L12 3l9 7.5"></path>
+                  <path d="M5 9.5V20h14V9.5"></path>
+                  <path d="M9.5 20v-6h5v6"></path>
+                </svg>
+              </div>
+              <h4 class="service-title">Residential Architecture &amp; Interiors</h4>
+              <p class="service-desc">
+                Full-home renovations, high-rise penthouses, and heritage townhouses re-zoned for cross-ventilation, acoustic calm, and generous natural light.
+              </p>
+              <ul class="service-list">
+                <li>• Spatial re-planning &amp; civil rework</li>
+                <li>• Kitchens, wardrobes &amp; wet-area waterproofing</li>
+                <li>• Lighting design &amp; concealed HVAC integration</li>
+              </ul>
+            </article>
+
+            <article class="service-card">
+              <div class="service-card-top">
+                <span class="service-index">02 / COMMERCIAL</span>
+                <svg class="service-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="4" y="4" width="16" height="16" rx="1"></rect>
+                  <path d="M9 20v-7a3 3 0 0 1 6 0v7"></path>
+                  <line x1="4" y1="9" x2="20" y2="9"></line>
+                </svg>
+              </div>
+              <h4 class="service-title">Boutique Commercial &amp; Hospitality</h4>
+              <p class="service-desc">
+                Tactile wellness studios, flagship retail rooms, and artisanal cafés designed to hold foot traffic effortlessly while radiating warmth.
+              </p>
+              <ul class="service-list">
+                <li>• Brand-to-space spatial translation</li>
+                <li>• Acoustic limewash &amp; curved partitions</li>
+                <li>• Custom reception counters &amp; display niches</li>
+              </ul>
+            </article>
+
+            <article class="service-card">
+              <div class="service-card-top">
+                <span class="service-index">03 / CRAFT &amp; MILLWORK</span>
+                <svg class="service-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="8"></circle>
+                  <path d="M12 4v16"></path>
+                  <path d="M4 12h16"></path>
+                </svg>
+              </div>
+              <h4 class="service-title">Bespoke Furniture &amp; Material Curation</h4>
+              <p class="service-desc">
+                Workshop-crafted Burma teakwood joinery, hand-poured terrazzo with brass inlays, woven rattan cane, and artisanal stone selection.
+              </p>
+              <ul class="service-list">
+                <li>• Custom fluted paneling &amp; cane headboards</li>
+                <li>• Aged brass hardware &amp; sculptural lighting</li>
+                <li>• Handwoven dhurries &amp; indoor botanical styling</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Our 4-Stage Turnkey Process -->
+      <section id="process" class="studio-section" aria-labelledby="process-heading">
+        <div class="studio-container">
+          <p class="studio-eyebrow">How We Work</p>
+          <h2 class="studio-heading" id="process-heading">
+            Our 4-Stage <em>Turnkey Process</em>
+          </h2>
+
+          <div class="process-timeline">
+            <article class="process-step">
+              <p class="process-num">STAGE 01</p>
+              <h3 class="process-title">Spatial Audit &amp; Concept</h3>
+              <p class="process-copy">
+                Measured site survey, structural &amp; sunlight mapping, circulation re-zoning, and a cohesive architectural mood narrative.
+              </p>
+              <span class="process-duration">Weeks 1 – 2</span>
+            </article>
+
+            <article class="process-step">
+              <p class="process-num">STAGE 02</p>
+              <h3 class="process-title">Material &amp; Joinery Sampling</h3>
+              <p class="process-copy">
+                Physical sample trays of Burma teak, terrazzo aggregates, Italian marble slabs, limewash swatches, and aged brass pulls.
+              </p>
+              <span class="process-duration">Weeks 3 – 4</span>
+            </article>
+
+            <article class="process-step">
+              <p class="process-num">STAGE 03</p>
+              <h3 class="process-title">Civil &amp; Craft Execution</h3>
+              <p class="process-copy">
+                Dedicated site supervision covering civil demolition, concealed electrical/HVAC, stone laying, and workshop-built millwork.
+              </p>
+              <span class="process-duration">Weeks 5 – 14</span>
+            </article>
+
+            <article class="process-step">
+              <p class="process-num">STAGE 04</p>
+              <h3 class="process-title">Styling &amp; Handover</h3>
+              <p class="process-copy">
+                Custom upholstery, handwoven dhurries, indoor greens, lighting calibration, and a thorough 45-point snag-free handover.
+              </p>
+              <span class="process-duration">Weeks 15 – 16</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Client Testimonials & Press Mentions -->
+      <section id="press" class="studio-section studio-section--surface" aria-labelledby="press-heading">
+        <div class="studio-container">
+          <div class="press-bar">
+            <p class="press-label">Featured In &amp; Recognized By</p>
+            <div class="press-logos" aria-label="Press publications">
+              <span class="press-wordmark">Architectural Digest India</span>
+              <span class="press-wordmark press-wordmark--italic">Elle Decor</span>
+              <span class="press-wordmark">Architectural Review</span>
+            </div>
+          </div>
+
+          <p class="studio-eyebrow">Client Perspectives</p>
+          <h2 class="studio-heading" id="press-heading" style="margin-bottom: clamp(1.75rem, 3.5vw, 2.5rem);">
+            Spaces Lived In, <em>Stories Shared</em>
+          </h2>
+
+          <div class="testimonials-grid">
+            <blockquote class="testimonial-card">
+              <p class="testimonial-quote">
+                “They stripped away twenty years of builder-grade clutter and gave our Gurugram apartment quiet warmth—the fluted teak wall and terrazzo brass inlays still stop every guest at the door.”
+              </p>
+              <footer class="testimonial-meta">
+                <p class="testimonial-author">Rohan &amp; Meera Kapoor</p>
+                <p class="testimonial-project">3BHK Residence • DLF Phase V, Gurugram</p>
+              </footer>
+            </blockquote>
+
+            <blockquote class="testimonial-card">
+              <p class="testimonial-quote">
+                “Restoring a 1970s Jor Bagh townhouse without losing its soul took real restraint. The limewash walls and cane joinery feel timeless, cool in Delhi summers, and deeply personal.”
+              </p>
+              <footer class="testimonial-meta">
+                <p class="testimonial-author">Vikramaditya &amp; Tara Sen</p>
+                <p class="testimonial-project">Heritage Townhouse • Jor Bagh, South Delhi</p>
+              </footer>
+            </blockquote>
+
+            <blockquote class="testimonial-card">
+              <p class="testimonial-quote">
+                “From acoustic calm to the curved terracotta counter, Aangan &amp; Atelier delivered our Indiranagar lounge on schedule in 12 weeks—turning an awkward shell into a sanctuary.”
+              </p>
+              <footer class="testimonial-meta">
+                <p class="testimonial-author">Ananya Deshmukh, Founder</p>
+                <p class="testimonial-project">Boutique Wellness Studio • Indiranagar, Bengaluru</p>
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Consultation Inquiry -->
+      <section id="inquire" class="studio-section" aria-labelledby="inquire-heading">
+        <div class="studio-container">
+          <div class="inquire-grid">
+            <div>
+              <p class="studio-eyebrow">Begin a Conversation</p>
+              <h2 class="studio-heading" id="inquire-heading">
+                Commission a Thoughtful <em>Transformation</em>
+              </h2>
+              <p class="inquire-lead">
+                We take on a curated roster of residential and boutique commercial commissions each quarter across Delhi NCR, Mumbai, and Bengaluru. Share your property details to schedule an initial spatial consultation.
+              </p>
+
+              <ul class="inquire-offices">
+                <li>
+                  <strong>Delhi NCR Studio</strong>
+                  <span>DLF Golf Course Road, Gurugram</span>
+                </li>
+                <li>
+                  <strong>Mumbai Atelier</strong>
+                  <span>Pali Hill, Bandra West</span>
+                </li>
+                <li>
+                  <strong>Bengaluru Studio</strong>
+                  <span>100 Feet Road, Indiranagar</span>
+                </li>
+                <li>
+                  <strong>Direct Desk</strong>
+                  <span>studio@aanganatelier.in</span>
+                </li>
+              </ul>
+            </div>
+
+            <form class="inquire-form" data-inquire-form novalidate>
+              <div class="inquire-form-row">
+                <div class="inquire-field">
+                  <label for="inq-name">Full Name</label>
+                  <input id="inq-name" name="name" type="text" placeholder="Aditi Rao" required />
+                </div>
+                <div class="inquire-field">
+                  <label for="inq-contact">Email or Phone</label>
+                  <input id="inq-contact" name="contact" type="text" placeholder="aditi@domain.in" required />
+                </div>
+              </div>
+
+              <div class="inquire-form-row">
+                <div class="inquire-field">
+                  <label for="inq-city">City</label>
+                  <select id="inq-city" name="city">
+                    <option value="Delhi NCR">Delhi NCR (Gurugram / South Delhi)</option>
+                    <option value="Mumbai">Mumbai</option>
+                    <option value="Bengaluru">Bengaluru</option>
+                    <option value="Other">Other Indian City</option>
+                  </select>
+                </div>
+                <div class="inquire-field">
+                  <label for="inq-scope">Project Type</label>
+                  <select id="inq-scope" name="scope">
+                    <option value="Full Residence Remodel">Full Residence Remodel</option>
+                    <option value="Heritage Villa / Townhouse">Heritage Villa / Townhouse</option>
+                    <option value="Boutique Commercial / Hospitality">Boutique Commercial / Hospitality</option>
+                    <option value="Kitchen & Bespoke Joinery">Kitchen &amp; Bespoke Joinery</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="inquire-field">
+                <label for="inq-notes">Site &amp; Timeline Notes</label>
+                <textarea
+                  id="inq-notes"
+                  name="notes"
+                  rows="3"
+                  placeholder="Share approximate area (sq. ft.), current condition, and target handover window..."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="inquire-submit">Request Consultation</button>
+              <div class="inquire-feedback" data-inquire-feedback hidden role="status"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="studio-footer">
+      <div class="studio-footer-inner">
+        <span>&copy; 2026 Aangan &amp; Atelier. Architectural Interior Design, India.</span>
+        <a href="#top">Back to Top &uarr;</a>
+      </div>
+    </footer>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

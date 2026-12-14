@@ -1,0 +1,51 @@
+/* ==========================================================================
+   Aangan Atelier — Warm Editorial Interior Design Tokens
+   Override any --aa-* variable in your host stylesheet to theme the section.
+   ========================================================================== */
+
+:root {
+  /* Surface & Linen Palette */
+  --aa-bg-canvas: #f7f4ef;
+  --aa-bg-surface: #efe8dc;
+  --aa-bg-elevated: #fcfaf6;
+  --aa-bg-dark: #1f1b18;
+
+  /* Ink Hierarchy */
+  --aa-ink-primary: #1f1b18;
+  --aa-ink-secondary: #5c5147;
+  --aa-ink-muted: #84776a;
+  --aa-ink-on-dark: #f7f3ec;
+
+  /* Material Accents (Brass, Terracotta, Teak, Sage) */
+  --aa-accent-brass: #a87b38;
+  --aa-accent-brass-soft: #c59b57;
+  --aa-accent-terracotta: #9b4f35;
+  --aa-accent-teak: #6b442b;
+  --aa-accent-sage: #4a5d4a;
+
+  /* Borders & Hairlines */
+  --aa-border-subtle: rgba(31, 27, 24, 0.11);
+  --aa-border-strong: rgba(31, 27, 24, 0.22);
+  --aa-border-light: rgba(252, 250, 246, 0.28);
+
+  /* Shadows */
+  --aa-shadow-stage: 0 24px 60px -24px rgba(31, 27, 24, 0.24),
+    0 8px 20px -10px rgba(31, 27, 24, 0.12);
+  --aa-shadow-handle: 0 8px 24px rgba(18, 14, 11, 0.34);
+
+  /* Typography */
+  --aa-font-display: 'Cormorant Garamond', 'Georgia', 'Times New Roman', serif;
+  --aa-font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --aa-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Layout & Radii */
+  --aa-container-max: 1240px;
+  --aa-radius-sm: 6px;
+  --aa-radius-md: 12px;
+  --aa-radius-lg: 18px;
+  --aa-radius-pill: 999px;
+
+  /* Motion */
+  --aa-ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --aa-duration-snap: 420ms;
+}
